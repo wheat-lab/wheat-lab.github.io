@@ -41,8 +41,10 @@ For browser tests, install Chromium once with `pnpm exec playwright install chro
 | Review with indexing disabled | `pnpm build` | `pnpm preview` on [port 4180](http://127.0.0.1:4180/) |
 | Check the public version locally | `pnpm build:release` | `pnpm preview:release` on [port 4181](http://127.0.0.1:4181/) |
 
-## Before publishing
+## Publish to GitHub Pages
 
-Check the public address in [pages.js](src/pages.js) and the [social sharing image](public/media/wheat-lab-share.jpg). The release build generates a separate HTML file for each page, with its own canonical address and sharing metadata. It removes `noindex,nofollow` only in `dist-release/`. Test the five tabs and the application page on desktop and phone. Check the optional CV reminder, email draft and long-answer copy option without sending email. In the release preview, reload a phone-sized page with JavaScript blocked. All five navigation links should be usable and the application page should show the questions and email instructions. With JavaScript enabled, check the collapsible menu.
+1. Review the changes on `main`. Check the five tabs and application on desktop and phone.
+2. Open [Actions → Publish WHEAT Lab](https://github.com/wheat-lab/wheat-lab.github.io/actions/workflows/publish.yml). Choose **Run workflow**, select `main` and confirm **Run workflow**.
+3. Once both jobs succeed, verify [the live website](https://wheat-lab.github.io/).
 
-Only deploy the contents of `dist-release/` to the root of the lab website when ready. Neither build uploads files. Keep both output directories out of Git.
+The [workflow](.github/workflows/publish.yml) builds and tests the site before deploying only `dist-release/`. The release includes separate pages with canonical URLs and sharing metadata. The local review build keeps `noindex,nofollow`. Keep both output directories out of Git.

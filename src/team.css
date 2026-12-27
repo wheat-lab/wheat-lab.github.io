@@ -4,10 +4,10 @@
   padding-block:clamp(40px,4vw,64px);
   row-gap:clamp(56px,5.5vw,88px);
 }
-.member {
+.member, .alumni {
   display:grid;
   grid-template-columns:clamp(30.5%,23vw,350px) minmax(0,1fr);
-  gap:4.5%;
+  column-gap:4.5%;
   align-items:center;
 }
 .member-photo {
@@ -58,7 +58,7 @@
   font-weight:450;
 }
 .member-copy {overflow-wrap:anywhere; text-wrap:pretty}
-.member-copy h2 {
+.member-copy h2, .alumni h2 {
   margin:0 0 6px;
   font-size:clamp(25px,2.2vw,32px);
   line-height:1.2;
@@ -86,9 +86,15 @@
   text-underline-offset:4px;
 }
 .member-links a:hover {color:var(--heading);text-decoration-thickness:2px}
+/* Align alumni with the biographies, including in the single-column layout. */
+.alumni > * {grid-column:-2}
+.alumni ul {list-style:none; margin:0; padding:0}
+.alumni li + li {margin-top:4px}
+.alumni span {color:var(--muted)}
 @media(max-width:760px) {
   .team-list.frame {padding-block:30px 36px;row-gap:44px}
-  .member {grid-template-columns:1fr;gap:22px}
+  .member, .alumni {grid-template-columns:1fr}
+  .member {row-gap:22px}
   .member-photo {width:clamp(160px,48vw,232px)}
   .member-role + p {margin-top:13px}
   .member-links {gap:0 18px;font-size:16px}

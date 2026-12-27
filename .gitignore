@@ -10,3 +10,6 @@ coverage/
 *.pem
 *.key
 .runtime/
+dist-release/
+test-results/
+playwright-report/

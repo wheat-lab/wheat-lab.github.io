@@ -1,0 +1,24 @@
+{
+  "graduate": {
+    "heading": "Graduate Students",
+    "intro": "Dr. Jiang will be accepting master’s and doctoral students. You can learn more about the application process at U of I for the",
+    "masters": {
+      "label": "M.S. in Psychology",
+      "url": "https://www.uidaho.edu/academics/degree-finder/psychology-ms#application-information"
+    },
+    "doctoral": {
+      "label": "Ph.D. in Psychology",
+      "url": "https://www.uidaho.edu/academics/degree-finder/experimental-psychology-phd#application-information"
+    }
+  },
+  "undergraduate": {
+    "heading": "Undergraduate Research Assistants",
+    "intro": "If you are interested in helping with our research, please complete the",
+    "linkLabel": "research assistant application"
+  },
+  "inquiry": {
+    "heading": "Have questions?",
+    "intro": "Feel free to",
+    "linkLabel": "contact Dr. Jiang"
+  }
+}

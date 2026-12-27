@@ -1,0 +1,54 @@
+{
+  "contexts": [
+    {
+      "authors": "Jiang, Q., Wang, D., Yang, Z., & Choi, J.-K.",
+      "year": 2023,
+      "title": "Bidirectional relationships between parenting stress and child behavior problems in multi-stressed, single-mother families: A cross-lagged panel model",
+      "journal": "Family Process",
+      "volume": "62",
+      "issue": "2",
+      "pages": "671–686",
+      "doi": "10.1111/famp.12796"
+    },
+    {
+      "authors": "Wang, D., Jiang, Q., Yang, Z., & Choi, J.-K.",
+      "year": 2021,
+      "title": "The longitudinal influences of adverse childhood experiences and positive childhood experiences at family, school, and neighborhood on adolescent depression and anxiety",
+      "journal": "Journal of Affective Disorders",
+      "volume": "292",
+      "pages": "542–551",
+      "doi": "10.1016/j.jad.2021.05.108"
+    }
+  ],
+  "caregiving": [
+    {
+      "authors": "Jiang, Q., Wilhite, H., Williams, N. A., Dev, D. A., Clark, C. A. C., Avari, P., & Ladd, S. B.",
+      "year": 2026,
+      "title": "Mindful parenting and toddlers’ food responsiveness: The role of controlling feeding practices",
+      "journal": "Journal of Extension",
+      "volume": "64",
+      "issue": "1",
+      "pages": "19",
+      "doi": "10.66752/1077-5315.5184"
+    },
+    {
+      "authors": "Jiang, Q., Koire, A., Lin, H.-C., Feldman, N., Ma, C., Erdei, C., Mittal, L., Roffman, J. L., & Liu, C. H.",
+      "year": 2025,
+      "title": "Behavioral activation and postpartum mental health among mothers during the COVID-19 pandemic",
+      "journal": "Journal of Prenatal and Perinatal Psychology and Health",
+      "volume": "39",
+      "issue": "3",
+      "pages": "42–63",
+      "doi": "10.62858/apph251203"
+    },
+    {
+      "authors": "Jiang, Q., Feldman, N., Koire, A., Ma, C., Mittal, L., Lin, H.-C., Erdei, C., Roffman, J. L., & Liu, C. H.",
+      "year": 2024,
+      "title": "Infant neurodevelopment during the COVID-19 pandemic: Associations with maternal pandemic-related experiences, parenting stress, and self-efficacy",
+      "journal": "Early Human Development",
+      "volume": "193",
+      "pages": "106018",
+      "doi": "10.1016/j.earlhumdev.2024.106018"
+    }
+  ]
+}

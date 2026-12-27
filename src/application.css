@@ -1,0 +1,101 @@
+.application.frame {
+  max-width: 720px;
+  padding-block: 24px 60px;
+  overflow-wrap: anywhere;
+}
+.application-back { display: inline-flex; align-items: center; min-height: 44px; font-size: var(--type-detail); }
+.application h1 {
+  margin: 8px 0 16px;
+  color: var(--forest);
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.16;
+  text-wrap: balance;
+}
+.application h1:focus { outline: none; }
+.application section { margin-block: 32px; }
+.application section h2 { color: var(--forest); }
+.application-note, .cv-reminder span, .application .field p, .application .field span, .review-note, .review .copy-status {
+  font-size: var(--type-detail);
+  color: var(--muted);
+  font-weight: 400;
+}
+.application-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px 24px;
+}
+.application .full { grid-column: 1 / -1; }
+.application .field { min-width: 0; padding: 0; margin: 0; border: 0; }
+.application .field > label, .application legend {
+  padding: 0;
+  font-weight: var(--weight-semibold);
+  color: var(--heading);
+}
+.application .field strong { font-weight: var(--weight-semibold); color: var(--heading); }
+.application .field > :is(input, textarea, select), .review .manual-copy {
+  display: block;
+  margin-top: 6px;
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #798c84;
+  background: white;
+  border-radius: 5px;
+  font: inherit;
+  color: inherit;
+  padding: 8px 12px;
+  resize: vertical;
+}
+.application :is(input, textarea, select):focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 2px;
+}
+.application .word-count { text-align: right; }
+.application .word-count strong { color: #9b341e; }
+.commitment-options { display: flex; gap: 26px; }
+.commitment-options label { display: flex; align-items: center; gap: 8px; min-height: 44px; cursor: pointer; }
+.commitment-options input { width: 18px; height: 18px; margin: 0; accent-color: var(--link); }
+.application-note strong, .cv-reminder strong { font-weight: 700; color: var(--heading); }
+.cv-reminder { margin-bottom: 16px; text-wrap: balance; }
+.application .application-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  background: var(--forest);
+  color: white;
+  padding: 10px 22px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.application .application-primary:hover { background: var(--link); }
+.review-note { margin-top: 4px; }
+.review dt { font-weight: var(--weight-semibold); color: var(--heading); }
+.review dd { margin: 0; font-weight: var(--weight-regular); }
+.draft-header { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin-block: 16px; }
+.draft-text {
+  margin: 0 0 16px;
+  padding: 20px;
+  background: #f4f7f5;
+  border-radius: 5px;
+  user-select: text;
+}
+.draft-text dd { white-space: pre-wrap; }
+.draft-text dd + dt { margin-top: var(--space-paragraph); }
+.application-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 24px; }
+button.application-back, .application-actions button:not(.application-primary), .application-actions a:not(.application-primary) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.review .copy-status:not(:empty) { margin-top: 12px; }
+@media (max-width: 600px) {
+  .application.frame { padding-block: 12px 42px; }
+  .application section { margin-block: 26px; }
+  .application-fields { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .application .application-primary { width: 100%; }
+  .application-actions { justify-content: space-between; gap: 6px 12px; }
+}

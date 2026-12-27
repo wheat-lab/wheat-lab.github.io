@@ -1,0 +1,54 @@
+{
+  "title": "Undergraduate Research Assistant Application",
+  "subject": "WHEAT Lab Research Assistant Application",
+  "intro": "Tell us about yourself and what you would like to explore at the WHEAT Lab. You will review your answers before sending them to Dr. Jiang from your email account.",
+  "cvReminder": "Please attach your CV to your **application email**.",
+  "sections": [
+    {
+      "heading": "About you",
+      "fields": [
+        {"id": "name", "label": "Full name", "autocomplete": "name"},
+        {"id": "email", "label": "Email address", "type": "email", "autocomplete": "email"},
+        {"id": "school", "label": "University", "autocomplete": "organization"},
+        {"id": "year", "label": "Year in school", "options": ["Freshman", "Sophomore", "Junior", "Senior", "Other"]},
+        {"id": "major", "label": "Declared or intended majors and minors", "emailLabel": "Majors and minors", "wide": true}
+      ]
+    },
+    {
+      "heading": "Research interests and experience",
+      "fields": [
+        {
+          "id": "interests", "label": "Why would you like to join the WHEAT Lab?", "emailLabel": "Why I want to join the WHEAT Lab", "rows": 4, "fewerThan": 250
+        },
+        {
+          "id": "experience", "label": "What research experience do you have?", "emailLabel": "Research experience", "rows": 3, "optional": true,
+          "hint": "You may include class projects, volunteer work as a research assistant, or other relevant experiences. The experience is not required for this position."
+        },
+        {
+          "id": "skills", "label": "What tools have you used to collect or analyze data?", "emailLabel": "Data collection and analysis tools", "rows": 2, "optional": true,
+          "hint": "Examples include Excel, Qualtrics, SPSS, R, and Python."
+        },
+        {
+          "id": "other", "label": "What other skills or experiences would you bring to the lab?", "emailLabel": "Other skills and experience", "rows": 3,
+          "hint": "You might describe working with children or families, volunteering, or collaborating on team projects."
+        },
+        {
+          "id": "goals", "label": "How would working in the lab support your academic or career goals?", "emailLabel": "Academic and career goals", "rows": 3
+        }
+      ]
+    },
+    {
+      "heading": "Availability and supporting materials",
+      "fields": [
+        {
+          "id": "commitment", "label": "Can you commit to working at least 10 hours per week for a minimum of two semesters?",
+          "emailLabel": "Availability (10+ hours per week for at least two semesters)", "type": "radio", "options": ["Yes", "No"]
+        },
+        {
+          "id": "start", "label": "When do you plan to start working in the lab?", "emailLabel": "Planned start", "wide": true,
+          "hint": "Please specify the semester and year (e.g., Fall 2027)."
+        }
+      ]
+    }
+  ]
+}

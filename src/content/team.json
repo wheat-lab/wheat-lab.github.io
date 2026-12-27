@@ -3,19 +3,37 @@
     "id": "qingyu-jiang",
     "name": "Qingyu Jiang, Ph.D.",
     "role": "Lab Director",
-    "photo": "./media/qingyu-jiang.webp",
+    "photo": "qingyu-jiang.webp",
     "crop": {
       "zoom": 100,
       "x": 50,
       "y": 42
     },
-    "bio": "Qingyu Jiang is an Assistant Professor of Psychology at the University of Idaho and director of the WHEAT Lab. She studies how family relationships, caregiver well-being, and community conditions shape children’s development and mental health. She also examines why parents turn to generative AI for advice and how that advice may influence everyday parenting decisions."
+    "bio": "Qingyu Jiang is an Assistant Professor in the Department of Psychology and Communication at the University of Idaho. She is also an affiliate faculty member with the Margaret Ritchie School of Family and Consumer Sciences and the Center of Biomedical Research Excellence in Nutrition and Women’s Health. Her research focuses on child development and mental health, with particular attention to children’s developmental contexts and early experiences, caregiver well-being, and parenting in the age of AI. She received her Ph.D. in Human Sciences with a specialization in Child, Youth, and Family Studies from the University of Nebraska-Lincoln and her B.A. in Psychology from Michigan State University. She completed her postdoctoral training in maternal and child mental health at Brigham and Women’s Hospital/Harvard Medical School. In her free time, she enjoys hiking, traveling, practicing yoga, and trying new outdoor activities.",
+    "links": [
+      {
+        "label": "Faculty Profile",
+        "href": "https://www.uidaho.edu/people/qjiang"
+      },
+      {
+        "label": "Google Scholar",
+        "href": "https://scholar.google.com/citations?user=ZQPFSWsAAAAJ&hl=en"
+      },
+      {
+        "label": "ResearchGate",
+        "href": "https://www.researchgate.net/profile/Qingyu-Jiang?ev=hdr_xprf"
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/qingyujiang/"
+      }
+    ]
   },
   {
     "id": "grace-hess",
     "name": "Grace Hess",
     "role": "Graduate Student",
-    "photo": "./media/grace-hess.webp",
+    "photo": "grace-hess.webp",
     "crop": {
       "zoom": 248,
       "x": 55,
@@ -27,7 +45,7 @@
     "id": "katelyn-perlman",
     "name": "Katelyn Perlman",
     "role": "Research Assistant",
-    "photo": "./media/katelyn-perlman.webp",
+    "photo": "katelyn-perlman.webp",
     "crop": {
       "inset": true
     },
@@ -37,7 +55,7 @@
     "id": "isabelle-wellborn",
     "name": "Isabelle Wellborn",
     "role": "Research Assistant",
-    "photo": "./media/isabelle-wellborn.webp",
+    "photo": "isabelle-wellborn.webp",
     "crop": {
       "zoom": 162,
       "x": 48.5,

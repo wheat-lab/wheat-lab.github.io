@@ -1,0 +1,23 @@
+{
+  "areas": [
+    {
+      "id": "contexts",
+      "title": "Developmental Contexts and Child Adaptation",
+      "description": "We examine how developmental contexts and family processes shape children’s development and mental health. Across family, community, cultural, and socioeconomic contexts, we study parenting stress, coparenting, and parent-child relationships to understand social-emotional development and the risk of behavioral and mental health problems. Much of this research draws on the Future of Families and Child Wellbeing Study, a national longitudinal study with substantial representation of racially and ethnically diverse families and families experiencing economic disadvantage. We use repeated assessments from birth through early childhood and into adolescence to trace how early experiences and caregiving relate to later adjustment."
+    },
+    {
+      "id": "caregiving",
+      "title": "Caregiver Well-Being and Early Childhood Development",
+      "description": "We study how psychological and relational resources support caregiver well-being, responsive caregiving, and early childhood development. Parents’ well-being matters in its own right and is central to the relationships through which young children grow. Our work focuses on self-compassion, self-efficacy, mindful parenting, and social support across pregnancy, infancy, and early childhood. We explore how these resources relate to parents’ experiences of mental health and stress, their responses during challenging parent-child interactions, and young children’s emotional, social, and cognitive development. We are particularly interested in how caregivers manage their own emotions while helping children learn to regulate theirs. This research also guides our plans for nature-based, mindfulness-informed programs that combine shared outdoor activities with practices to strengthen caregiver emotion regulation and responsive interaction."
+    },
+    {
+      "id": "ai",
+      "title": "Mental Health and Parenting in the Age of AI",
+      "description": "We investigate how parents use generative AI for support and what these interactions may mean for mental health, parenting, and family relationships. We ask when and why parents turn to AI, the kinds of support they seek, and how their needs and experiences relate to their mental health and family resources. We examine whether AI support that feels helpful also offers reliable guidance that is responsive to parents’ needs, appropriate for child development, and relevant to everyday family life. Our goal is to understand the immediate and longer-term implications of AI support, including how it relates to coping, help-seeking, and parenting decisions.",
+      "workInProgress": [
+        "Jiang, Q., et al. Supporting parental well-being: A review of large language model-based mental health chatbots.",
+        "Jiang, Q., et al. Generative AI in early childhood parenting: A scoping review of parents’ use and experiences."
+      ]
+    }
+  ]
+}

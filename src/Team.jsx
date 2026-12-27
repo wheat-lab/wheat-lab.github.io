@@ -9,7 +9,7 @@ function Member({member}) {
   const {zoom = 100, x = 50, y = 50, inset} = member.crop || {};
   return <section className="member" aria-labelledby={id}>
     {photo ? <div className={inset ? "member-photo photo-inset" : "member-photo"}
-      style={inset ? {"--portrait": `url("${photo}")`} : undefined}>
+      style={inset ? {"--portrait": `url("${new URL(photo, document.baseURI).href}")`} : undefined}>
       <img src={photo} alt={`Portrait of ${name}`}
         style={{width: `${zoom}%`, transform: `translate(-${x}%, -${y}%)`}}/>
     </div> :

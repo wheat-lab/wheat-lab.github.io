@@ -1,0 +1,48 @@
+[
+  {
+    "id": "qingyu-jiang",
+    "name": "Qingyu Jiang, Ph.D.",
+    "role": "Lab Director",
+    "photo": "./media/qingyu-jiang.webp",
+    "crop": {
+      "zoom": 100,
+      "x": 50,
+      "y": 42
+    },
+    "bio": "Qingyu Jiang is an Assistant Professor of Psychology at the University of Idaho and director of the WHEAT Lab. She studies how family relationships, caregiver well-being, and community conditions shape children’s development and mental health. She also examines why parents turn to generative AI for advice and how that advice may influence everyday parenting decisions."
+  },
+  {
+    "id": "grace-hess",
+    "name": "Grace Hess",
+    "role": "Graduate Student",
+    "photo": "./media/grace-hess.webp",
+    "crop": {
+      "zoom": 248,
+      "x": 55,
+      "y": 53.5
+    },
+    "bio": "Grace Hess received her B.S. in Psychology at the University of Idaho, and is continuing her education by working towards a M.S. in Psychology. Although her past research focused on clinical psychology, Grace has a passion for helping children, caretakers, and teachers. She is especially interested in researching child, parent, and teacher stress and interactions, child behavior, supporting those involved in special education, and developing stronger connections between parents, educators, and current research developments. Grace is interested in a future role assisting the above, whether that is through research, behavioral intervention or child psychology, or school administrative work. Outside of school, Grace loves to read, try new hobbies, and revamp her apartment. She'd also like to give her two cats, Mishko and Oliver, an honorable mention for their emotional support during her education journey."
+  },
+  {
+    "id": "katelyn-perlman",
+    "name": "Katelyn Perlman",
+    "role": "Research Assistant",
+    "photo": "./media/katelyn-perlman.webp",
+    "crop": {
+      "inset": true
+    },
+    "bio": "Katelyn Perlman is a sophomore studying Psychology and Child Development at the University of Idaho. Her main interests regarding research revolve around the experiences or factors that impact the development of a child. Katelyn also volunteers with children through the University of Idaho’s Children's Center and some of Moscow, Idaho’s local elementary schools, including A.B. MacDonald Elementary School. After graduation, Katelyn hopes to go onto graduate school to pursue a Psy.D in either Clinical or Developmental Psychology, in which she hopes to become a Child Clinical Psychologist in the future. Outside of schooling and other work-related activities, Katelyn loves to grab coffee with friends, find cozy places around town and take tons of photos of anything she finds interesting."
+  },
+  {
+    "id": "isabelle-wellborn",
+    "name": "Isabelle Wellborn",
+    "role": "Research Assistant",
+    "photo": "./media/isabelle-wellborn.webp",
+    "crop": {
+      "zoom": 162,
+      "x": 48.5,
+      "y": 52
+    },
+    "bio": "Isabelle Wellborn is a junior majoring in Psychology and minoring in Pre-Health Professional Studies and Women’s, Gender, and Sexuality Studies at the University of Idaho. Her research interests focus on how parental mental health, particularly maternal postpartum depression and early life experiences, contribute to children’s cognitive, verbal, and social-emotional development. Isabelle currently interns at the Latah Recovery Community Center in Moscow, where she creates a welcoming environment for peers and supports community wellness programming. Previously, she interned with the Women’s, Gender, and Sexuality Studies program on campus and worked in assisted living and memory care. After graduation, she plans to pursue a PsyD in clinical psychology. Outside of the lab, Isabelle enjoys cooking, crafting, and spending time with her pets."
+  }
+]

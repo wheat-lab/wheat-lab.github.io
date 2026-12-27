@@ -1,0 +1,98 @@
+.team-list.frame {
+  max-width:1080px;
+  display:grid;
+  padding-block:clamp(40px,4vw,64px);
+  row-gap:clamp(56px,5.5vw,88px);
+}
+.member {
+  display:grid;
+  grid-template-columns:clamp(30.5%,23vw,350px) minmax(0,1fr);
+  gap:4.5%;
+  align-items:center;
+}
+.member-photo {
+  position:relative;
+  overflow:hidden;
+  width:100%;
+  aspect-ratio:1;
+  border-radius:50%;
+}
+.member-photo img {
+  position:absolute;
+  left:50%;
+  top:50%;
+  max-width:none;
+  height:auto;
+}
+/* The close-up already fills the original frame. Keep the portrait proportional
+   and use the same photo's wall and lower edge behind the inset. */
+@supports (mask-composite:intersect) {
+  .photo-inset {
+    background:var(--portrait) center top / 108% 155% no-repeat;
+  }
+  .photo-inset::before {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:var(--portrait) center bottom / 84% 158% no-repeat;
+    clip-path:inset(85% 0 0);
+  }
+  .photo-inset img {
+    box-sizing:border-box;
+    height:100%;
+    padding:4% 8% 0;
+    object-fit:contain;
+    object-position:top;
+    mask-image:linear-gradient(to right,transparent 8%,black 14% 85%,transparent 89%),
+               linear-gradient(to bottom,transparent 4%,black 7% 86%,transparent 90%);
+    mask-composite:intersect;
+  }
+}
+.photo-slot {
+  display:grid;
+  place-items:center;
+  background:#edf2ed;
+  color:#59766a;
+  font-size:clamp(56px,5.8vw,90px);
+  line-height:1;
+  font-weight:450;
+}
+.member-copy {overflow-wrap:anywhere; text-wrap:pretty}
+.member-copy h2 {
+  margin:0 0 6px;
+  font-size:clamp(25px,2.2vw,32px);
+  line-height:1.2;
+  font-weight:650;
+  color:var(--forest);
+}
+.member-role {color:var(--heading);font-size:18px;font-weight:600}
+.member-role + p {margin-top:16px}
+.member-placeholder {color:var(--muted)}
+.member-links {
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 20px;
+  padding:0;
+  margin:9px 0 0;
+  list-style:none;
+  font-weight:500;
+}
+.member-links a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--link);
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.member-links a:hover {color:var(--heading);text-decoration-thickness:2px}
+@media(max-width:760px) {
+  .team-list.frame {padding-block:30px 36px;row-gap:44px}
+  .member {grid-template-columns:1fr;gap:22px}
+  .member-photo {width:clamp(160px,48vw,232px)}
+  .member-role + p {margin-top:13px}
+  .member-links {gap:0 18px;font-size:16px}
+}
+@media(max-width:480px) {
+  .member-links {display:grid;grid-template-columns:repeat(2,max-content);column-gap:28px}
+}

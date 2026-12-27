@@ -1,0 +1,143 @@
+/* Shared academic typography. Keep each text role identical across pages. */
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('/media/source-sans-3-roman.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('/media/source-sans-3-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  --ink: #303837;
+  --muted: #596562;
+  --heading: #243431;
+  --line: #dde3df;
+  --link: #2c6259;
+  --placeholder: #f2f5f2;
+  --sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+  --type-name: 2.125rem;
+  --type-section: 1.25rem;
+  --type-subsection: 1.0625rem;
+  --type-body: 1.0625rem;
+  --type-detail: .9375rem;
+  --type-nav: .9375rem;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --leading-name: 1.25;
+  --leading-section: 1.35;
+  --leading-subsection: 1.4;
+  --leading-body: 1.5;
+  --space-paragraph: 12px;
+  --space-heading: 12px;
+  --space-header-nav: 20px;
+  --space-heading-compact: 8px;
+  --space-guest-course: 4px;
+  --space-education: 6px;
+  --space-section: 28px;
+  --space-subsection: 20px;
+  --space-research-lead: 32px;
+  --reading-measure: 45rem;
+  --biography-measure: 70ch;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+/* Keep centered pages aligned when only the longer pages need a scrollbar. */
+html { background: #fff; font-size: 100%; scrollbar-gutter: stable both-edges; }
+@supports not (scrollbar-gutter: stable both-edges) {
+  html { overflow-y: scroll; }
+}
+body { margin: 0; color: var(--ink); font: var(--weight-regular) var(--type-body)/var(--leading-body) var(--sans); font-optical-sizing: auto; font-synthesis: none; letter-spacing: normal; }
+a { color: var(--link); text-underline-offset: 4px; text-decoration-thickness: 1px; }
+a:hover { color: var(--heading); text-decoration-thickness: 2px; }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--link); outline-offset: 5px; border-radius: 1px; }
+button { font: inherit; color: var(--link); cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+/* One margin owns each gap: prose has no trailing margin to add to sections. */
+p { margin: 0; }
+p + p { margin-top: var(--space-paragraph); }
+/* All page and major-section headings share a 20 px scale at every viewport. */
+h1, h2 { font-family: var(--sans); font-weight: var(--weight-semibold); color: var(--heading); text-wrap: pretty; font-size: var(--type-section); line-height: var(--leading-section); letter-spacing: normal; margin: 0 0 var(--space-heading); }
+h3, .teaching-role > h2 { color: var(--heading); font: var(--weight-semibold) var(--type-subsection)/var(--leading-subsection) var(--sans); margin: 0 0 var(--space-heading); }
+.academic-page { width: 100%; max-width: 1048px; margin: auto; padding: 42px 44px 24px; }
+.academic-main { overflow-wrap: anywhere; }
+.academic-main:focus { outline: none; }
+.identity { display: flex; align-items: flex-start; }
+.identity-text { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+.site-name { font: var(--weight-semibold) var(--type-name)/var(--leading-name) var(--sans); color: var(--heading); letter-spacing: normal; text-decoration: none; overflow-wrap: anywhere; }
+.academic-nav { margin: var(--space-header-nav) 0 var(--space-section); border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.nav-list { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px 32px; }
+.nav-list a { display: flex; align-items: center; min-height: 40px; color: var(--muted); font: var(--weight-medium) var(--type-nav)/var(--leading-body) var(--sans); text-decoration: none; }
+.nav-list a[aria-current='page'] { color: var(--heading); text-decoration: underline; text-underline-offset: 10px; text-decoration-thickness: 2px; }
+.nav-list a:hover { color: var(--heading); text-decoration: underline; }
+.menu-toggle { display: none; border: 0; border-radius: 0; background: transparent; padding: 0; min-height: 44px; font: var(--weight-medium) var(--type-nav)/var(--leading-body) var(--sans); text-align: left; }
+.profile { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 36px; align-items: start; }
+.portrait { width: 220px; aspect-ratio: 4 / 5; object-fit: cover; }
+.portrait-placeholder { display: grid; place-items: center; background: var(--placeholder); padding: 18px; color: var(--muted); font-size: var(--type-detail); text-align: center; }
+/* Text-only pages share one column; the portrait biography keeps its own measure. */
+.biography p { max-width: var(--biography-measure); text-wrap: pretty; }
+.reading p { text-wrap: pretty; }
+.profile-links { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 8px 24px; list-style: none; padding: 0; margin: var(--space-section) 0 0; font-size: var(--type-nav); font-weight: var(--weight-medium); }
+.profile-links a, .pending-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 4px 0; }
+.profile-icon { display: inline-block; flex: 0 0 18px; width: 18px; height: 18px; }
+.pending-link { color: var(--muted); }
+.pending-link small { font-size: var(--type-detail); font-weight: var(--weight-regular); }
+/* Each shared flow rule owns its gap without stacking paragraph margins. */
+.education, .research-area, .content-section,
+.teaching-role + .teaching-role,
+.content-section p + h3, .contact-email { margin-top: var(--space-section); }
+.selected-publication, .current-projects { margin-top: var(--space-subsection); }
+.research-page > .research-area:first-of-type { margin-top: var(--space-research-lead); }
+.teaching-role > h2, .lab-page .content-section > h3 { margin-bottom: var(--space-heading-compact); }
+.education-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr; font-size: var(--type-body); }
+.education-list li { line-height: var(--leading-body); }
+.education-list li + li { margin-top: var(--space-education); }
+.reading { max-width: var(--reading-measure); }
+.publication + .publication { margin-top: var(--space-paragraph); }
+/* Citations and project titles share the original supporting-text treatment. */
+.citation-details, .project-title { font: var(--weight-regular) var(--type-detail)/var(--leading-body) var(--sans); color: var(--muted); margin-bottom: 0; }
+/* Semibold identifies PDF actions without relying on color or an underline. */
+.publication-pdf, .publication-pdf:hover { text-decoration: none; font-weight: var(--weight-semibold); }
+.course-list { list-style: none; padding: 0; margin: 0; }
+.course-list li + li { margin-top: 0; }
+.role-university { font-weight: var(--weight-regular); font-style: normal; }
+.lab-page > h1 { text-align: center; }
+.lab-status { color: var(--muted); text-align: center; }
+.postal-address { font-style: normal; margin: 0; }
+.academic-footer { border-top: 1px solid var(--line); margin-top: var(--space-section); padding-top: 18px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 25px; color: var(--muted); font-size: var(--type-detail); }
+.academic-footer a { color: var(--muted); }
+.review-note { flex-basis: 100%; color: var(--muted); font-size: var(--type-detail); line-height: var(--leading-body); margin: 8px 0 0; }
+.skip-link { position: absolute; top: 8px; left: 12px; z-index: 10; padding: 8px 14px; background: white; transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+@media (max-width: 800px) {
+  .profile { grid-template-columns: 200px minmax(0, 1fr); gap: 28px; }
+  .portrait { width: 200px; }
+  .nav-list { gap: 4px 25px; }
+}
+@media (max-width: 720px) {
+  .profile { grid-template-columns: 1fr; gap: 25px; }
+  .portrait { width: 200px; max-width: 100%; }
+}
+@media (max-width: 600px) {
+  .academic-page { padding: 26px 22px 22px; }
+  :root { --type-name: 1.875rem; --space-header-nav: 16px; --space-section: 24px; --space-research-lead: 28px; }
+  .guest-courses li + li { margin-top: var(--space-guest-course); }
+  .academic-nav { padding-bottom: 10px; }
+  .menu-ready .menu-toggle { display: block; }
+  .menu-ready .nav-list { display: none; }
+  .menu-ready .nav-list.is-open { display: flex; }
+  .nav-list a { min-height: 44px; }
+  .profile-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; }
+  .profile-links a, .profile-links .pending-link { align-items: flex-start; }
+  .profile-links .profile-icon { margin-top: 4px; }
+  .profile-links .pending-link small { display: block; }
+}
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

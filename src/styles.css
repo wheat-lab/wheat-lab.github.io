@@ -1,0 +1,177 @@
+html {scrollbar-gutter:auto}
+:root {--forest:#1b302b; --head:100px; --edge:7.65vw}
+body {background:white}
+button {border:0; background:transparent; color:inherit; padding:0; display:inline-flex; align-items:center; justify-content:center}
+main:focus {outline:none}
+.frame {width:calc(100% - var(--edge)*2); max-width:1440px; margin-inline:auto}
+.mast {background:white; position:relative; z-index:3}
+.mast-row {height:var(--head); display:flex; align-items:center; justify-content:space-between}
+.brand {display:flex; align-items:center; flex-direction:column; color:var(--forest); font-size:17px; font-weight:800; line-height:1; text-decoration:none; padding-bottom:5px}
+.brand img {width:76px; height:76px}
+.brand span {word-spacing:.08em}
+#navigation {
+  display:flex; align-items:center; gap:clamp(25px,2.45vw,46px);
+  font-size:18px; font-weight:500; color:#191919;
+  /* Darken Pride Gold for text on white while keeping the full gold on accents. */
+  --nav-active:#966f00
+}
+#navigation a {
+  display:flex; align-items:center; min-height:44px;
+  color:inherit; text-decoration:none; transition:color .18s
+}
+#navigation a:is([aria-current="page"],:focus-visible) {color:var(--nav-active)}
+@media (hover:hover) {
+  #navigation a:hover {color:var(--nav-active)}
+}
+.mobile-menu {display:none}
+
+/* The children's faces frame the center. Keep the strongest shade behind the text. */
+.hero {
+  isolation:isolate; position:relative; display:grid; align-items:center;
+  color:white; background:#17201e;
+  min-height:clamp(520px,calc(100vh - var(--head)),54vw);
+  min-height:clamp(520px,calc(100svh - var(--head)),54vw);
+}
+.hero-photo,.hero::before {
+  position:absolute; inset:0; width:100%; height:100%; pointer-events:none
+}
+.hero-photo {z-index:-2; object-fit:cover; object-position:50% 44%}
+.hero::before {
+  content:""; z-index:-1;
+  background:radial-gradient(ellipse 63% 70% at center,rgba(7,10,10,.73),
+                             rgba(7,10,10,.64) 50%,rgba(7,10,10,.46))
+}
+.hero-inner {padding-block:36px 52px; text-align:center}
+.hero h1 {
+  color:inherit; margin:0; text-wrap:balance; text-shadow:0 2px 10px #10181442;
+  font-size:clamp(32px,4vw,76px); font-weight:600; line-height:1.12
+}
+.hero h1 > span {display:block}
+
+/* Keep the title and the deepest part of the scrim in the open field. */
+.page-banner {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  display:grid;
+  align-items:center;
+  /* Leave a little more room for two-line titles on phones. */
+  min-height:clamp(25.5vw,21.5vw + 35px,29.5vw);
+  background:var(--forest);
+}
+.page-banner img,.page-banner::before {
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+}
+/* One full-width photo. Choose the vertical framing for each scene. */
+.page-banner img {
+  z-index:-2;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center var(--focus-y,50%);
+}
+.page-banner::before {
+  content:"";
+  z-index:-1;
+  background:radial-gradient(ellipse 64% 105% at var(--shade,17% 50%),
+    rgba(7,10,10,.68),rgba(7,10,10,.56) 48%,rgba(7,10,10,.42));
+}
+.research .page-banner {--focus-y:22%}
+.team .page-banner {--focus-y:32%}
+.join .page-banner {--focus-y:6%}
+.contact .page-banner {--focus-y:26%; --shade:50% 44%}
+.page-banner h1 {
+  margin:0;
+  padding:16px var(--edge);
+  font-size:clamp(30px,3.75vw,68px);
+  font-weight:600;
+  line-height:1.12;
+  color:white;
+  text-shadow:0 2px 10px #10181442;
+}
+/* The string runs across the lower half of the open sky. */
+.contact .page-banner h1 {
+  text-align:center;
+  padding-bottom:calc(16px + 4vw);
+}
+.welcome,.detail {max-width:830px; padding:42px 0 62px; overflow-wrap:anywhere}
+.welcome h2 {font-size:clamp(30px,2.6vw,40px); line-height:1.16; font-weight:650; color:var(--forest); text-align:center; margin-bottom:16px}
+.welcome p {font-size:18px; line-height:1.45; text-wrap:pretty}
+.welcome p+p {margin-top:9px}
+.detail {padding-top:50px; max-width:780px}
+.detail .reading {max-width:none}
+.detail .area-link {margin-top:28px}
+.contact .detail {text-align:center}
+
+@media (max-width:1100px) {
+  :root {--head:90px; --edge:6vw}
+  .brand {font-size:16px}
+  .brand img {height:66px; width:66px}
+  #navigation {font-size:17px}
+  .hero {min-height:clamp(480px,calc(100svh - var(--head)),56vw)}
+}
+@media (max-width:900px) {
+  :root {--edge:5vw}
+  #navigation {gap:22px}
+  .hero {min-height:clamp(410px,calc(100svh - var(--head)),60vw)}
+  .hero-photo {object-position:42% center}
+}
+@media(max-width:760px) {
+  :root {--edge:6vw; --head:80px}
+  .page-banner h1 {font-size:clamp(20px,6vw,30px)}
+  .team .page-banner h1 {
+    margin-left:var(--edge);
+    padding-inline:0;
+    max-width:3em;
+  }
+  .contact .page-banner h1 {font-size:clamp(22px,3.75vw,30px)}
+  .brand {font-size:14px; padding-bottom:4px}
+  .brand img {height:58px; width:58px}
+  .mobile-menu {display:inline-flex; width:46px; height:46px; margin-right:-9px}
+  #navigation {display:none; position:absolute; inset:100% 0 auto; height:auto; max-height:calc(100svh - var(--head)); overflow-y:auto; padding:6px var(--edge) 18px; box-shadow:0 12px 12px #13150d14; background:white}
+  #navigation.expanded {display:block}
+  #navigation a {min-height:48px; border-top:1px solid #e9eae9}
+  .welcome,.detail {padding-block:30px 42px}
+  .welcome p {font-size:17px}
+}
+
+@media(max-width:600px) {
+  .contact .page-banner h1 {
+    justify-self:center;
+    font-size:clamp(18px,5.5vw,27px);
+    max-width:6.7em;
+    text-wrap:balance;
+    padding:6px 0 calc(6px + 6vw);
+  }
+  /* On phones, the crop leaves room for the type below the child's face. */
+  .hero {align-items:end; min-height:clamp(550px,calc(100svh - var(--head)),min(180vw,830px))}
+  .hero-photo {object-position:91% center}
+  .hero::before {
+    background:linear-gradient(172deg,rgba(7,10,10,.32) 11%,rgba(7,10,10,.43) 28%,
+                               rgba(7,10,10,.69) 59%,rgba(7,10,10,.78))
+  }
+  .hero-inner {padding-block:32px min(27vw,14svh,120px)}
+  .hero h1 {font-size:clamp(28px,9vw,42px)}
+  .hero h1 span span {display:block}
+}
+@media(max-height:600px) {
+  :root {--head:68px}
+  .brand img {width:48px; height:48px}
+  .brand {font-size:13px}
+}
+@media(max-height:600px) and (max-width:600px) {
+  .hero {min-height:max(480px,calc(100svh - var(--head)))}
+  .hero-photo {object-position:94% center}
+}
+@media(max-height:520px) and (min-width:601px) {
+  .hero {min-height:clamp(410px,62vw,440px)}
+  .hero-inner {padding-block:36px}
+}
+@media(prefers-reduced-motion:reduce){
+  #navigation a {transition:none}
+}
+@media(prefers-contrast:more){
+  #navigation {--nav-active:#7c5100}
+}

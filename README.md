@@ -4,7 +4,9 @@ Website for the Well-being, Health, Early Adaptation and Thriving Lab at the Uni
 
 ## Edit on GitHub
 
-Open a file below, select the pencil icon, edit the text and review the diff before committing. Keep JSON keys, double quotes and commas intact. Saving changes does not publish the website.
+This repository and its commit history are public. Anyone can read changes as soon as you commit on GitHub or push from your computer. The [live website](https://wheat-lab.github.io/) updates only after you manually [publish to GitHub Pages](#publish-to-github-pages).
+
+Open a file below, select the pencil icon, edit the text and review the diff before committing. Keep JSON keys, double quotes and commas intact.
 
 | What to change | File |
 | --- | --- |
@@ -22,7 +24,7 @@ Open a file below, select the pencil icon, edit the text and review the diff bef
 
 **To add a publication**, copy one entry under the relevant area in [publications.json](src/content/publications.json). Keep entries in display order. The area key matches the corresponding `id` in [research.json](src/content/research.json). Enter the DOI once, starting with `10.`. Use `pages` for a page range or article number and omit `issue` if there is none. The site formats the journal and volume in italics, displays the full DOI as plain text and links `[PDF]` to the publisher through that DOI.
 
-**To add a member**, upload the portrait to [public/media](public/media), copy a member record in [team.json](src/content/team.json) and give it a unique `id`. Use just the filename for `photo`. The `links` and `crop` fields are optional.
+**To add a member**, copy a record in [team.json](src/content/team.json) and fill in a unique `id`, `name`, `role` and `bio`. For a portrait, upload the image to [public/media](public/media) and use just the filename for `photo`. You can omit `photo`, `links` and `crop`.
 
 **Undergraduate applications** open on a separate page under Join Us. Give each field a unique `id`. Use `fewerThan` for an exclusive word limit and double asterisks for emphasis in hints. Set `emailLabel` to shorten a question in the review and email only. Students review their answers and send them from their own email account to the address in [contact.json](src/content/contact.json).
 
@@ -34,7 +36,7 @@ Use Node.js 24 and pnpm 11.25.0. Run `pnpm install --frozen-lockfile` once, then
 
 Run `pnpm check` to check publication records, research area IDs, portrait files, alumni names and years, application fields, email and graduate links. Both builds run these checks.
 
-For browser tests, install Chromium once with `pnpm exec playwright install chromium --only-shell`. Run `pnpm test` after editing the application or contact page. Playwright builds the release site, starts a temporary local preview on port 4182 and checks form validation, Back and Forward, email drafts, copying, instructions without JavaScript and phone address wrapping. Tests use fictional answers and never send email or write to your clipboard.
+For browser tests, install Chromium once with `pnpm exec playwright install chromium --only-shell`. Run `pnpm test` to build the release and start a temporary preview on port 4182. Playwright checks the metadata, logo, styles and navigation on every page. It also tests form validation, Back and Forward, email drafts, copying, instructions without JavaScript and phone address wrapping. Tests use fictional answers and never send email or write to your clipboard.
 
 | Purpose | Build | Preview |
 | --- | --- | --- |
@@ -45,6 +47,8 @@ For browser tests, install Chromium once with `pnpm exec playwright install chro
 
 1. Review the changes on `main`. Check the five tabs and application on desktop and phone.
 2. Open [Actions → Publish WHEAT Lab](https://github.com/wheat-lab/wheat-lab.github.io/actions/workflows/publish.yml). Choose **Run workflow**, select `main` and confirm **Run workflow**.
-3. Once both jobs succeed, verify [the live website](https://wheat-lab.github.io/).
+3. Wait for **build**, **deploy** and **verify** to pass, then review [the live website](https://wheat-lab.github.io/).
 
-The [workflow](.github/workflows/publish.yml) builds and tests the site before deploying only `dist-release/`. The release includes separate pages with canonical URLs and sharing metadata. The local review build keeps `noindex,nofollow`. Keep both output directories out of Git.
+The [workflow](.github/workflows/publish.yml) publishes only the tested files in `dist-release/`. It then checks the public URLs and compares the downloaded files with that build. If only **verify** fails, the site has already deployed. Check the paths in the log and retry the failed job if cached files are still updating.
+
+The local review build keeps `noindex,nofollow`. Keep both output directories out of Git.

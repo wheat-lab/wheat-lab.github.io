@@ -24,7 +24,12 @@ for (const [id, papers] of Object.entries(publications)) {
   }
 }
 assert.equal(new Set(members.map(m => m.id)).size, members.length, "Duplicate id in team.json");
-for (const {name, photo} of members) {
+for (const [i, member] of members.entries()) {
+  for (const key of ["id", "name", "role", "bio"]) {
+    const value = member[key];
+    assert(typeof value === "string" && value.trim(), `team.json, item ${i + 1} needs a value for ${key}`);
+  }
+  const {name, photo} = member;
   if (photo) assert(existsSync(new URL("../public/media/" + photo, import.meta.url)), `Missing portrait for ${name}: ${photo}`);
 }
 for (const {name, years} of alumni) {

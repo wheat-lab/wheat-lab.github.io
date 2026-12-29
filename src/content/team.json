@@ -30,18 +30,6 @@
     ]
   },
   {
-    "id": "grace-hess",
-    "name": "Grace Hess",
-    "role": "Graduate Student",
-    "photo": "grace-hess.webp",
-    "crop": {
-      "zoom": 248,
-      "x": 55,
-      "y": 53.5
-    },
-    "bio": "Grace Hess received her B.S. in Psychology at the University of Idaho, and is continuing her education by working towards a M.S. in Psychology. Although her past research focused on clinical psychology, Grace has a passion for helping children, caretakers, and teachers. She is especially interested in researching child, parent, and teacher stress and interactions, child behavior, supporting those involved in special education, and developing stronger connections between parents, educators, and current research developments. Grace is interested in a future role assisting the above, whether that is through research, behavioral intervention or child psychology, or school administrative work. Outside of school, Grace loves to read, try new hobbies, and revamp her apartment. She'd also like to give her two cats, Mishko and Oliver, an honorable mention for their emotional support during her education journey."
-  },
-  {
     "id": "katelyn-perlman",
     "name": "Katelyn Perlman",
     "role": "Research Assistant",
